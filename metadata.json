@@ -1,0 +1,6 @@
+{
+  "name": "Trayline",
+  "description": "Digital canteen management system with a zero-dependency Java REST backend for ordering, kitchen queues, menu management, inventory tracking, member wallets, and daily sales reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
